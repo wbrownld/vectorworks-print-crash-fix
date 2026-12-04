@@ -1,0 +1,2 @@
+SetPref(12346, true);
+Message('Script Complete.');
